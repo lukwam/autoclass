@@ -2,14 +2,14 @@
 
 [![CI](https://github.com/lukwam/autoclass/actions/workflows/ci.yml/badge.svg)](https://github.com/lukwam/autoclass/actions/workflows/ci.yml)
 [![Prices updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Flukwam%2Fautoclass%2Fmain%2Fdocs%2Fprices.json&query=%24.updated&label=prices%20updated&color=4285F4)](docs/prices.json)
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Flukwam.github.io%2Fautoclass%2F&label=site)](https://lukwam.github.io/autoclass/)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fautoclass.lukwam.dev%2F&label=site)](https://autoclass.lukwam.dev/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Estimate what [Autoclass](https://cloud.google.com/storage/docs/autoclass) would cost for a Google Cloud Storage bucket, compared to keeping everything in Standard storage.
 
-**[Open the calculator →](https://lukwam.github.io/autoclass/)**
+**[Open the calculator →](https://autoclass.lukwam.dev/)**
 
-[![Screenshot of the Autoclass Calculator](.github/screenshot.png)](https://lukwam.github.io/autoclass/)
+[![Screenshot of the Autoclass Calculator](.github/screenshot.png)](https://autoclass.lukwam.dev/)
 
 ## What it models
 
