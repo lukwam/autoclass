@@ -1,9 +1,11 @@
 # Autoclass Calculator
 
 [![CI](https://github.com/lukwam/autoclass/actions/workflows/ci.yml/badge.svg)](https://github.com/lukwam/autoclass/actions/workflows/ci.yml)
-[![Prices updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Flukwam%2Fautoclass%2Fmain%2Fdocs%2Fprices.json&query=%24.updated&label=prices%20updated&color=4285F4)](docs/prices.json)
+[![Update prices](https://github.com/lukwam/autoclass/actions/workflows/prices.yml/badge.svg)](https://github.com/lukwam/autoclass/actions/workflows/prices.yml)
+[![Release](https://img.shields.io/github/v/release/lukwam/autoclass?color=blue)](https://github.com/lukwam/autoclass/releases/latest)
+[![Prices updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Flukwam%2Fautoclass%2Fmain%2Fdocs%2Fprices.json&query=%24.updated&label=prices%20updated&logo=googlecloud&logoColor=white&color=4285F4)](docs/prices.json)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fautoclass.lukwam.dev%2F&label=site)](https://autoclass.lukwam.dev/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![License](https://img.shields.io/github/license/lukwam/autoclass)](LICENSE)
 
 Estimate what [Autoclass](https://cloud.google.com/storage/docs/autoclass) would cost for a Google Cloud Storage bucket, compared to keeping everything in Standard storage.
 
