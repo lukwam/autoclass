@@ -19,7 +19,8 @@ repos:
       - id: ty
         name: ty (type check)
         entry: ty check
-        language: system
+        language: python
+        additional_dependencies: ["ty==0.0.88"]
         types: [python]
         pass_filenames: false
   - repo: https://github.com/biomejs/pre-commit
